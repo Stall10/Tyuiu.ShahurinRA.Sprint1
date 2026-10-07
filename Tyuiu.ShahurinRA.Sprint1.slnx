@@ -10,6 +10,7 @@
   </Folder>
   <Folder Name="/Task2/">
     <Project Path="Tyuiu.ShahurinRA.Sprint1.Task2.V12.Lib/Tyuiu.ShahurinRA.Sprint1.Task2.V12.Lib.csproj" Id="9b733564-a108-4ffe-8920-aded1a755e3a" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task2.V12.Test/Tyuiu.ShahurinRA.Sprint1.Task2.V12.Test.csproj" Id="ec9147f3-d4ae-4556-8036-23f635cafe0e" />
     <Project Path="Tyuiu.ShahurinRA.Sprint1.Task2.V12/Tyuiu.ShahurinRA.Sprint1.Task2.V12.csproj" Id="415c4a17-eaeb-41b9-90cd-931e8602b29c" />
   </Folder>
 </Solution>
