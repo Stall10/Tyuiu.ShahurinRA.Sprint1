@@ -23,4 +23,19 @@
     <Project Path="Tyuiu.ShahurinRA.Sprint1.Task4.V23.Test/Tyuiu.ShahurinRA.Sprint1.Task4.V23.Test.csproj" Id="1fb59e11-cd5c-47cd-8afe-d3753d610bde" />
     <Project Path="Tyuiu.ShahurinRA.Sprint1.Task4.V23/Tyuiu.ShahurinRA.Sprint1.Task4.V23.csproj" Id="4175793d-1c45-4c3c-a69d-d8764f7c71b8" />
   </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task5.V7.Lib/Tyuiu.ShahurinRA.Sprint1.Task5.V7.Lib.csproj" Id="7d0f13a8-382e-4c83-ad42-1d0f200311d0" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task5.V7.Test/Tyuiu.ShahurinRA.Sprint1.Task5.V7.Test.csproj" Id="691138e7-bd30-4704-acfd-0019e127485f" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task5.V7/Tyuiu.ShahurinRA.Sprint1.Task5.V7.csproj" Id="6f42cc05-505d-4426-9c94-35acd101879c" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task6.V7.Lib/Tyuiu.ShahurinRA.Sprint1.Task6.V7.Lib.csproj" Id="07c5220f-ca59-4ee8-aa41-a7b62cc7b6c3" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task6.V7.Test/Tyuiu.ShahurinRA.Sprint1.Task6.V7.Test.csproj" Id="6ac364b3-c689-40a0-9557-ef9e99bb94ed" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task6.V7/Tyuiu.ShahurinRA.Sprint1.Task6.V7.csproj" Id="4356f4be-c50d-4018-bb02-57b460c415b4" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task7.V3.Lib/Tyuiu.ShahurinRA.Sprint1.Task7.V3.Lib.csproj" Id="81d97f8a-e98c-430a-ae5d-3eb6de61549c" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task7.V3.Test/Tyuiu.ShahurinRA.Sprint1.Task7.V3.Test.csproj" Id="e60e2d97-1709-4bea-82f2-612bbf260196" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint1.Task7.V3/Tyuiu.ShahurinRA.Sprint1.Task7.V3.csproj" Id="e4c9c74c-2196-44b1-aa63-f71c329e6d2a" />
+  </Folder>
 </Solution>
